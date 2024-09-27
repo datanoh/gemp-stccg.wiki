@@ -36,7 +36,13 @@ Alongside your seed deck, you <i>must</i> bring a mission pile, and you <i>may</
 
 #### Clarifications: Unique Seed Cards (3.1.0.1)
 
+A seed card marked as "unique", such as Dead End, may technically be seeded more than once, but — like all unique cards — only one copy may be in play at any given time. If a second copy of the same card played by the same player is encountered, earned, or activated while the first is still in play, the second copy is immediately discarded.
+
+> TODO: Build this specific example as a test to make sure uniqueness rules cover it
+
 #### Tip: A Typical Seed Deck (3.1.0.2)
+
+> Nothing to implement
 
 #### Open Rules: No Dilemma Seed Limit (3.1.0.3)
 
