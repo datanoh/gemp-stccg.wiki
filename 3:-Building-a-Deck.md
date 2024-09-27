@@ -4,11 +4,21 @@ Your Star Trek CCG ~~game~~ <i>deck</i> consists of a <i>seed deck</i> of <i>up 
 
 > "Game deck" as a term is not used in the code. The term is never used meaningfully in the rules. The ST:CCG Gemp code has a SubDeck class that represents the various decks within the deck (draw deck, seed deck, side decks, etc.). Cards in a deck are assigned to a SubDeck through the deck builder interface. Valid deck contents are flushed out more in Rulebook 3.1 and 3.2.
 
-> TODO: Seed decks not yet implemented
+> TODO: Side decks not yet implemented
 
 ### Borg Rule: Non-[Bor] Borg Cards in Your Deck (3.0.1)
 
+> TODO: Borg rules not yet implemented
+
 ## Seed Deck (3.1)
+
+Your seed deck contains the cards you will use <i>before</i> the first turn. Your seed deck will probably include Dilemmas and Facilities, and might include Artifacts, Doorways, and other cards that state they may be seeded. You may include as many copies of each card as you like, as long as the total size of your seed deck is <i>no larger</i> than 30 cards.
+
+> Seed deck size limit is enforced in GameFormat.validateDeck(). This is called by the deck builder interface whenever changes are made to the deck. It is also called by the hall when creating a new game or joining an existing table or tournament.
+
+> RULES QUESTION: This item doesn't explicitly put limits on the types of cards you can include in a seed deck. Given that it is legal to mis-seed cards under a mission as a bluff, my guess is that any card is legal to include in the seed deck.
+
+> TODO: May be helpful to add a warning in the deck builder interface when a card is included in the seed deck but can only be mis-seeded.
 
 #### Clarifications: Unique Seed Cards (3.1.0.1)
 
