@@ -3,6 +3,7 @@
 Your Star Trek CCG ~~game~~ <i>deck</i> consists of a <i>seed deck</i> of <i>up to</i> 30 cards, plus a <i>draw deck</i> of <i>at least</i> 30 cards. Your seed deck consists of the cards you play during the game setup, while your draw deck consists of the cards you will play during the main game. You may also use any number of <i>side decks</i>, if you include the doorways to open them in your seed deck.
 
 > "Game deck" as a term is not used in the code. The term is never used meaningfully in the rules. The ST:CCG Gemp code has a SubDeck class that represents the various decks within the deck (draw deck, seed deck, side decks, etc.). Cards in a deck are assigned to a SubDeck through the deck builder interface. Valid deck contents are flushed out more in Rulebook 3.1 and 3.2.
+> TODO: Seed decks not yet implemented
 
 ### Borg Rule: Non-[Bor] Borg Cards in Your Deck (3.0.1)
 
