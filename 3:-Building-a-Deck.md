@@ -46,7 +46,13 @@ A seed card marked as "unique", such as Dead End, may technically be seeded more
 
 #### Open Rules: No Dilemma Seed Limit (3.1.0.3)
 
+The Dilemma Seed Limit rule does not apply under Open Rules. Open-format decks may seed any number of copies of the same dilemma.
+
+> TODO: Open rules not yet implemented
+
 #### Tip: Sites Without a Nor (3.1.0.4)
+
+> Nothing to implement
 
 ### Mission Pile (3.1.1)
 
