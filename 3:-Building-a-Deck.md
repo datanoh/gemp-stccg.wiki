@@ -26,7 +26,7 @@ No more than two copies of any single card may be seeded under Missions during t
 
 > RULES QUESTION: This doesn't seem to be a true statement. You can seed them, but if two copies have already been encountered, subsequent ones will be declared mis-seeds.
 
-> TODO MVP: Rules on declaring mis-seeds have not yet been implemented in the code
+> TODO: [MVP] Rules on declaring mis-seeds have not yet been implemented in the code
 
 Alongside your seed deck, you <i>must</i> bring a mission pile, and you <i>may</i> bring a site pile. These are separate from the seed deck, and they do not count toward its 30-card limit. (You may not include Missions or Sites in your 30-card seed deck.)
 
