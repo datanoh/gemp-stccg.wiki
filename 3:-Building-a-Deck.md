@@ -14,11 +14,17 @@ Your Star Trek CCG ~~game~~ <i>deck</i> consists of a <i>seed deck</i> of <i>up 
 
 Your seed deck contains the cards you will use <i>before</i> the first turn. Your seed deck will probably include Dilemmas and Facilities, and might include Artifacts, Doorways, and other cards that state they may be seeded. You may include as many copies of each card as you like, as long as the total size of your seed deck is <i>no larger</i> than 30 cards.
 
-> Seed deck size limit is enforced in GameFormat.validateDeck(). This is called by the deck builder interface whenever changes are made to the deck. It is also called by the hall when creating a new game or joining an existing table or tournament.
+> Seed deck is represented by SubDeck.SEED_DECK. Seed deck size limit is enforced in GameFormat.validateDeck(). This is called by the deck builder interface whenever changes are made to the deck. It is also called by the hall when creating a new game or joining an existing table or tournament.
 
 > RULES QUESTION: This item doesn't explicitly put limits on the types of cards you can include in a seed deck. Given that it is legal to mis-seed cards under a mission as a bluff, my guess is that any card is legal to include in the seed deck.
 
 > TODO: May be helpful to add a warning in the deck builder interface when a card is included in the seed deck but can only be mis-seeded.
+
+Alongside your seed deck, you <i>must</i> bring a mission pile, and you <i>may</i> bring a site pile. These are separate from the seed deck, and they do not count toward its 30-card limit. (You may not include Missions or Sites in your 30-card seed deck.)
+
+> Mission pile is represented by SubDeck.MISSIONS. More specifics on its structure below in 3.1.1.
+
+> TODO: Site pile not yet implemented
 
 #### Clarifications: Unique Seed Cards (3.1.0.1)
 
